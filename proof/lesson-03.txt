@@ -1,0 +1,14 @@
+﻿# Lesson 3 exercise proof - the pipeline
+Note: file names replaced with placeholders for privacy; sizes are unchanged.
+
+PS> Get-ChildItem $HOME\Downloads -File | Sort-Object Length -Descending | Select-Object -First 5 Name, Length
+
+Name       Length
+----       ------
+file-1.mp4 334962440
+file-2.exe  98146456
+file-3.exe  96195872
+file-4.exe  85526056
+file-5.exe  76609928
+
+Lesson learned: each pipeline step receives objects, so Sort-Object and Select-Object work on properties by name.
