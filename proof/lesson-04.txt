@@ -1,0 +1,33 @@
+﻿# Lesson 4 exercise proof - variables and types
+Note: prompts shortened to 'PS>'; Get-Member output trimmed to the relevant lines.
+
+PS> $name = "Ada"; $n = 42
+PS> "Hello $name, n plus 1 is $($n + 1)"
+Hello Ada, n plus 1 is 43
+PS> $list = 1, 2, 3; $list += 4; $list.Count
+4
+PS> $h = @{a = 1; b = 2}; $h.c = 3; $h.a
+1
+PS> $n.GetType().Name
+Int32
+PS> [int]"7" + 1
+8
+PS> "7" + 1
+71
+PS> $procs | Select-Object - First 3 Name
+Select-Object : A positional parameter cannot be found that accepts argument 'First'.
+(typo: space after the dash; fixed by writing -First)
+
+Exercise: year from Get-Date
+PS> $d = Get-Date
+PS> $d | Get-Member
+   TypeName: System.DateTime
+   ...
+   Month                Property       int Month {get;}
+   Year                 Property       int Year {get;}
+PS> $d.Year
+2026
+PS> $d.ToString("MMMM")
+December
+
+Lesson learned: Get-Member separates properties (read values) from methods (call with parentheses); parameter names must have no space after the dash.
