@@ -1,4 +1,5 @@
 ﻿# Lesson 1 exercise proof - Get-Help on a fresh machine
+Note: the real prompt was 'PS C:\Users\<name>>'. It is shortened to 'PS>' here so the public repo shows no local paths. Output below is otherwise unchanged.
 PS> Get-Help Get-Process -Examples
 
 NAME
@@ -15,3 +16,4 @@ REMARKS
            go to https://go.microsoft.com/fwlink/?LinkID=113324.
 
 Lesson learned: help files are not installed by default; run Update-Help (as admin) or use -Online.
+
