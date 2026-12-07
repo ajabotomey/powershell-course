@@ -1,0 +1,22 @@
+﻿# Lesson 8 capstone proof - rename .txt files with a date prefix
+Note: prompts shortened to 'PS>' and paths shown as ~ for privacy.
+Not run (no output provided): execution-policy check, CSV import/export, web API call.
+
+PS> Get-ChildItem -Filter *.txt | Rename-Item -NewName { (Get-Date -Format yyyy-MM-dd) + $_.Name } -WhatIf
+What if: Performing the operation "Rename File" on target "Item: ~\ps-demo\hello.txt Destination: ~\ps-demo\2026-12-07hello.txt".
+(preview caught a bug: no separator after the date)
+
+PS> Get-ChildItem -Filter *.txt | Rename-Item -NewName { (Get-Date -Format yyyy-MM-dd) + "-" + $_.Name } -WhatIf
+What if: Performing the operation "Rename File" on target "Item: ~\ps-demo\hello.txt Destination: ~\ps-demo\2026-12-07-hello.txt".
+(preview correct)
+
+PS> Get-ChildItem -Filter *.txt | Rename-Item -NewName { (Get-Date -Format yyyy-MM-dd) + "-" + $_.Name }
+PS> Get-ChildItem -Filter *.txt
+
+    Directory: ~\ps-demo
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         7/12/2026   1:21 PM             38 2026-12-07-hello.txt
+
+Lesson learned: preview bulk changes with -WhatIf; it caught a missing separator before any file was renamed.

@@ -69,3 +69,8 @@ Import-Csv data.csv | Export-Csv out.csv -NoTypeInformation
 Invoke-RestMethod https://api.github.com/zen
 ```
 **Capstone:** write a script that renames all `.txt` files in a folder to add today's date prefix.
+
+---
+## Wrap-up
+All 8 lessons were worked through with proof in [PROGRESS.md](PROGRESS.md). Open items: run a saved .ps1 script (needs the CurrentUser execution policy change) and the CSV and web API exercises from lesson 8.
+Next steps: write your own scripts in a scripts/ folder, and read about_* help topics (Get-Help about_*).
