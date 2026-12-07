@@ -1,0 +1,23 @@
+﻿# Lesson 1 proof - 2026-12-07
+PS> Get-Command -Verb Get | Select-Object -First 5 Name
+
+Name                            
+----                            
+Get-AppPackage                  
+Get-AppPackageAutoUpdateSettings
+Get-AppPackageDefaultVolume     
+Get-AppPackageLastError         
+Get-AppPackageLog               
+
+
+PS> Get-Command *process* | Select-Object -First 5 Name
+
+Name                             
+----                             
+ConvertTo-ProcessMitigationPolicy
+Debug-Process                    
+Enter-PSHostProcess              
+Exit-PSHostProcess               
+Get-Process                      
+
+
