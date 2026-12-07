@@ -1,0 +1,19 @@
+﻿# Lesson 6 follow-up proof - running a saved script
+Note: prompts shortened to 'PS>'.
+
+PS> Get-ExecutionPolicy -List
+        Scope ExecutionPolicy
+        ----- ---------------
+MachinePolicy       Undefined
+   UserPolicy       Undefined
+      Process       Undefined
+  CurrentUser       Undefined
+ LocalMachine       Undefined
+
+PS> Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+PS> Get-ExecutionPolicy -Scope CurrentUser
+RemoteSigned
+PS> .\hello.ps1 -Name "Ada"
+Hello from a script, Ada!
+
+Lesson learned: scripts are blocked until the execution policy allows them; CurrentUser RemoteSigned changes it for one account only.

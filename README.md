@@ -72,6 +72,7 @@ Invoke-RestMethod https://api.github.com/zen
 
 ---
 ## Wrap-up
-All 8 lessons were worked through with proof in [PROGRESS.md](PROGRESS.md). Open item: run a saved .ps1 script (needs the CurrentUser execution policy change).
+All 8 lessons were worked through with proof in [PROGRESS.md](PROGRESS.md). No open items.
 Next steps: write your own scripts in a scripts/ folder, and read about_* help topics (Get-Help about_*).
+
 
