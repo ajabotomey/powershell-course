@@ -1,0 +1,26 @@
+﻿# Lesson 2 exercise proof - files and folders
+Note: prompts shortened to 'PS>' and the user folder shown as ~ for privacy; output otherwise unchanged.
+
+PS ~\ps-demo\demo> Get-Content -Recurse
+Get-Content : A parameter cannot be found that matches parameter name 'Recurse'.
+(-Recurse belongs to Get-ChildItem, not Get-Content)
+
+PS ~\ps-demo\demo> Get-Content test.txt
+Hello, World!
+PS ~\ps-demo\demo> Set-Location ..
+PS ~\ps-demo> Get-ChildItem -Recurse
+
+    Directory: ~\ps-demo
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         7/12/2026   1:23 PM                demo
+-a----         7/12/2026   1:21 PM             38 hello.txt
+
+    Directory: ~\ps-demo\demo
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         7/12/2026   1:23 PM             15 test.txt
+
+Lesson learned: check which cmdlet owns a parameter with Get-Help <cmdlet> -Parameter <name>.
