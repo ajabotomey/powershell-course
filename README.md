@@ -1,4 +1,4 @@
-# PowerShell for Beginners (8 short lessons)
+﻿# PowerShell for Beginners (8 short lessons)
 
 Each lesson: read, run the examples, do the exercise. Open PowerShell (Win key, type `powershell`).
 
@@ -72,5 +72,6 @@ Invoke-RestMethod https://api.github.com/zen
 
 ---
 ## Wrap-up
-All 8 lessons were worked through with proof in [PROGRESS.md](PROGRESS.md). Open items: run a saved .ps1 script (needs the CurrentUser execution policy change) and the CSV and web API exercises from lesson 8.
+All 8 lessons were worked through with proof in [PROGRESS.md](PROGRESS.md). Open item: run a saved .ps1 script (needs the CurrentUser execution policy change).
 Next steps: write your own scripts in a scripts/ folder, and read about_* help topics (Get-Help about_*).
+

@@ -9,9 +9,10 @@
 | 5 | Loops and conditions | done | [proof/lesson-05.txt](proof/lesson-05.txt) |
 | 6 | Functions and scripts | function done; script run blocked by execution policy | [proof/lesson-06.txt](proof/lesson-06.txt) |
 | 7 | Errors and safety | done | [proof/lesson-07.txt](proof/lesson-07.txt) |
-| 8 | Real-world tasks | capstone done; CSV, web API and policy check not run | [proof/lesson-08.txt](proof/lesson-08.txt) |
+| 8 | Real-world tasks | capstone, CSV and web API done; policy check not run | [capstone](proof/lesson-08.txt), [CSV and API](proof/lesson-08-csv-api.txt) |
 
 Add a `proof/lesson-NN.txt` file (command + output) after each exercise, then commit and push.
+
 
 
 

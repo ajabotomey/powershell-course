@@ -1,0 +1,26 @@
+﻿# Lesson 8 proof - CSV and web API
+Note: prompts shortened to 'PS>' and paths removed for privacy.
+
+PS> Set-Content people.csv "Name,City
+>> Ada,London
+>> Linus,Helsinki"
+PS> Import-Csv people.csv | Where-Object City -eq "London"
+
+Name City
+---- ----
+Ada  London
+
+PS> Get-ChildItem | Select-Object Name, Length | Export-Csv files.csv -NoTypeInformation
+PS> Get-Content files.csv
+"Name","Length"
+"demo",
+"files.csv","0"
+"hello.ps1","63"
+"hello.txt","38"
+"people.csv","37"
+
+PS> Invoke-RestMethod https://api.github.com/zen
+Encourage flow.
+
+Notes: "demo" has no Length because folders have none. files.csv shows 0 because PowerShell had already created that empty file when the listing ran.
+Lesson learned: Import-Csv gives objects you can filter with Where-Object; Export-Csv writes any pipeline output to a file.
