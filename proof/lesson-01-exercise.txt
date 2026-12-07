@@ -1,0 +1,17 @@
+﻿# Lesson 1 exercise proof - Get-Help on a fresh machine
+PS> Get-Help Get-Process -Examples
+
+NAME
+    Get-Process
+
+ALIASES
+    gps
+    ps
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help Get-Process -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkID=113324.
+
+Lesson learned: help files are not installed by default; run Update-Help (as admin) or use -Online.
