@@ -1,0 +1,16 @@
+﻿# Lesson 1 exercise proof - Update-Help fix
+Note: prompts and paths shortened; only an excerpt of the help output is kept.
+
+PS> Update-Help
+Update-Help : Failed to update Help for the module(s) 'Microsoft.PowerShell.Host' with UI culture(s) {en-US} :
+There are multiple root elements. Line 71, position 26.
+(one module's help download was malformed; other modules are unaffected)
+
+PS> Update-Help -Force -ErrorAction SilentlyContinue
+PS> Get-Help Get-Process -Examples
+(help now shows 10 examples; the first is:)
+    Example 1: Get a list of all running processes on the local computer
+    Get-Process
+
+Answer: Example 1 runs Get-Process with no arguments, which lists every running process.
+Lesson learned: one failing module does not stop the rest; -ErrorAction SilentlyContinue lets Update-Help finish.
