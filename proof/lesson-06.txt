@@ -1,0 +1,19 @@
+﻿# Lesson 6 exercise proof - functions and scripts
+Note: prompts shortened to 'PS>' and paths shown as ~ for privacy.
+
+PS> .\hello.ps1
+.\hello.ps1 : File ~\ps-demo\hello.ps1 cannot be loaded because running scripts is disabled on this system.
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+(execution policy blocks .ps1 files; the policy was NOT changed, so script runs are not shown here)
+
+Exercise: Get-FileCount
+PS> function Get-FileCount { param([string]$D) (Get-ChildItem -Path $D -File -Recurse).Count }
+PS> Get-FileCount Get-Location
+0
+(wrong: the text "Get-Location" was passed as the folder path, not the command's result)
+PS> Get-FileCount (Get-Location)
+3
+(correct: parentheses run the command first; 3 = hello.txt, hello.ps1, demo\test.txt)
+
+Lesson learned: wrap a command in ( ) to pass its result as an argument; the execution policy blocks scripts by default.
