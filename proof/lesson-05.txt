@@ -1,0 +1,18 @@
+﻿# Lesson 5 exercise proof - loops and conditions
+Note: prompts shortened to 'PS>'.
+
+PS> foreach ($n in 1..10) {
+>> if ($n % 2 -eq 0) { "even" } else { "odd" }
+>> }
+odd
+even
+odd
+even
+odd
+even
+odd
+even
+odd
+even
+
+Lesson learned: % gives the remainder, -eq compares, and foreach runs a block once per item (1..10 is a range).

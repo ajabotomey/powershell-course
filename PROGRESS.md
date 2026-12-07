@@ -6,9 +6,11 @@
 | 2 | Files and folders | done | [proof/lesson-02.txt](proof/lesson-02.txt) |
 | 3 | The pipeline | done | [proof/lesson-03.txt](proof/lesson-03.txt) |
 | 4 | Variables and types | done | [proof/lesson-04.txt](proof/lesson-04.txt) |
-| 5-8 | see README | not started | |
+| 5 | Loops and conditions | done | [proof/lesson-05.txt](proof/lesson-05.txt) |
+| 6-8 | see README | not started | |
 
 Add a `proof/lesson-NN.txt` file (command + output) after each exercise, then commit and push.
+
 
 
 
