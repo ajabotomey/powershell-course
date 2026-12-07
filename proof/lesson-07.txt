@@ -1,0 +1,23 @@
+﻿# Lesson 7 exercise proof - errors and safety
+Note: prompts shortened to 'PS>' and paths shown as ~ for privacy.
+
+PS> Remove-Item .\demo -Recurse -WhatIf
+What if: Performing the operation "Remove Directory" on target "~\ps-demo\demo".
+PS> Get-ChildItem .\demo
+
+    Directory: ~\ps-demo\demo
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----         7/12/2026   1:23 PM             15 test.txt
+(folder and file still exist: -WhatIf deleted nothing)
+
+PS> try {
+>> Get-item C:\nope -ErrorAction Stop
+>> "this line is skipped"
+>> } catch {
+>> "not found"
+>> }
+not found
+
+Lesson learned: -WhatIf previews a change without making it; -ErrorAction Stop turns an error into one that try/catch can handle.

@@ -8,9 +8,11 @@
 | 4 | Variables and types | done | [proof/lesson-04.txt](proof/lesson-04.txt) |
 | 5 | Loops and conditions | done | [proof/lesson-05.txt](proof/lesson-05.txt) |
 | 6 | Functions and scripts | function done; script run blocked by execution policy | [proof/lesson-06.txt](proof/lesson-06.txt) |
-| 7-8 | see README | not started | |
+| 7 | Errors and safety | done | [proof/lesson-07.txt](proof/lesson-07.txt) |
+| 8 | see README | not started | |
 
 Add a `proof/lesson-NN.txt` file (command + output) after each exercise, then commit and push.
+
 
 
 
